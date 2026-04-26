@@ -9,7 +9,7 @@ fireclaw_client:
   mode: "remote"
   
   # Remote proxy URL (Raspberry Pi)
-  proxy_url: "http://192.168.0.131:8420"
+  proxy_url: "http://192.168.1.x:8420"
   
   # How often (seconds) to check proxy health before each request
   health_check_interval_seconds: 60

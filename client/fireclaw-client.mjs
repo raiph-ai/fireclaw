@@ -109,7 +109,7 @@ function parseSimpleYaml(text) {
  * Returns the proxy base URL from config, falling back to the Pi's default address.
  */
 function getProxyUrl() {
-  return state.config?.fireclaw_client?.proxy_url || 'http://192.168.0.131:8420';
+  return state.config?.fireclaw_client?.proxy_url || 'http://fireclaw.local:8420';
 }
 
 /**
